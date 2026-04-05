@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://clco6c04sfg7p"]
+
+[ext_resource type="Texture2D" uid="uid://bgggfmml1d3g8" path="res://Sprites/menuScreen.png" id="1_07duk"]
+[ext_resource type="FontFile" uid="uid://cngegx1jalnh0" path="res://Sprites/Fonts/mainFont.png" id="2_dsao3"]
+
+[node name="menu" type="Node2D"]
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Animation" type="AnimationPlayer" parent="."]
+root_node = NodePath("../MenuScreen")
+
+[node name="MenuScreen" type="Sprite2D" parent="."]
+position = Vector2(256, 256)
+texture = ExtResource("1_07duk")
+
+[node name="Label" type="Label" parent="."]
+z_index = 4096
+offset_left = 12.0
+offset_top = 49.0
+offset_right = 188.0
+offset_bottom = 72.0
+theme_override_fonts/font = ExtResource("2_dsao3")
+text = "pale errant"

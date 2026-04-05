@@ -1,0 +1,25 @@
+[remap]
+
+importer="font_data_image"
+type="FontFile"
+uid="uid://cngegx1jalnh0"
+path="res://.godot/imported/mainFont.png-46174f0c1ea7668a07388f454429af92.fontdata"
+
+[deps]
+
+source_file="res://Sprites/Fonts/mainFont.png"
+dest_files=["res://.godot/imported/mainFont.png-46174f0c1ea7668a07388f454429af92.fontdata"]
+
+[params]
+
+character_ranges=PackedStringArray("\'a\'-\'z\'", "\'0\'-\'5\'", "\'6\'-\'9\'", "\' \'")
+kerning_pairs=PackedStringArray()
+columns=32
+rows=2
+image_margin=Rect2i(0, 0, 0, 0)
+character_margin=Rect2i(0, 0, 0, 0)
+ascent=0
+descent=0
+fallbacks=[]
+compress=true
+scaling_mode=2

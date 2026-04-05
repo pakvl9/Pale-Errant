@@ -1,0 +1,326 @@
+[gd_scene load_steps=24 format=3 uid="uid://dxms0k1geu310"]
+
+[ext_resource type="Script" uid="uid://b3lhqxbxtdqb7" path="res://Scripts/EntitiesControls/monsterController.gd" id="1_hyvb2"]
+[ext_resource type="Texture2D" uid="uid://bwwqnbmidff3l" path="res://Sprites/handsSprites.png" id="1_xhoai"]
+[ext_resource type="Texture2D" uid="uid://y4h670xg02ek" path="res://Sprites/mainSprites.png" id="2_i44lo"]
+[ext_resource type="Texture2D" uid="uid://b2q68u0agiyg3" path="res://Sprites/bodyMonsterSprite.png" id="3_gixav"]
+[ext_resource type="PackedScene" uid="uid://ctpmdtuaj0pq" path="res://Scenes/Entities/Eyes/Beye.tscn" id="4_87gll"]
+[ext_resource type="PackedScene" uid="uid://do155u03lmyhk" path="res://Scenes/Entities/Eyes/Meye.tscn" id="5_82yvr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cyu0s"]
+atlas = ExtResource("2_i44lo")
+region = Rect2(16, 128, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_87gll"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cyu0s")
+}],
+"loop": false,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0d5xh"]
+atlas = ExtResource("3_gixav")
+region = Rect2(0, 0, 512, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6kwly"]
+atlas = ExtResource("3_gixav")
+region = Rect2(0, 64, 512, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yip5d"]
+atlas = ExtResource("3_gixav")
+region = Rect2(0, 128, 512, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gt3ev"]
+atlas = ExtResource("3_gixav")
+region = Rect2(0, 192, 512, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_22wnj"]
+atlas = ExtResource("3_gixav")
+region = Rect2(0, 256, 512, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h6y1g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0d5xh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6kwly")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yip5d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gt3ev")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_22wnj")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_82yvr"]
+size = Vector2(16, 15.9219)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xhoai"]
+atlas = ExtResource("1_xhoai")
+region = Rect2(288, 0, 96, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i44lo"]
+atlas = ExtResource("1_xhoai")
+region = Rect2(96, 0, 96, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gixav"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xhoai")
+}],
+"loop": false,
+"name": &"grab",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i44lo")
+}],
+"loop": false,
+"name": &"idle",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0d5xh"]
+size = Vector2(50, 74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hyvb2"]
+atlas = ExtResource("1_xhoai")
+region = Rect2(192, 0, 96, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ujuxu"]
+atlas = ExtResource("1_xhoai")
+region = Rect2(0, 0, 96, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yip5d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hyvb2")
+}],
+"loop": false,
+"name": &"grab",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ujuxu")
+}],
+"loop": false,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gt3ev"]
+size = Vector2(50, 74)
+
+[node name="monster" type="Node2D"]
+z_index = 11
+script = ExtResource("1_hyvb2")
+
+[node name="abyss" type="AnimatedSprite2D" parent="."]
+position = Vector2(-67, 606)
+scale = Vector2(64, 64)
+sprite_frames = SubResource("SpriteFrames_87gll")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="body" type="AnimatedSprite2D" parent="abyss"]
+position = Vector2(-0.515625, -8)
+scale = Vector2(0.015625, 0.015625)
+sprite_frames = SubResource("SpriteFrames_h6y1g")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.231613
+
+[node name="particles" type="CPUParticles2D" parent="abyss"]
+position = Vector2(-0.40625, -6.59375)
+amount = 100
+lifetime = 2.0
+randomness = 1.0
+lifetime_randomness = 1.0
+emission_shape = 3
+emission_rect_extents = Vector2(4.47, 1)
+direction = Vector2(0, 1)
+gravity = Vector2(0, -980)
+initial_velocity_max = 5.0
+anim_speed_min = 29.73
+anim_speed_max = 85.33
+anim_offset_min = 1.0
+anim_offset_max = 1.0
+
+[node name="eye11" parent="abyss" instance=ExtResource("4_87gll")]
+position = Vector2(-1.01563, -6.0625)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye12" parent="abyss" instance=ExtResource("4_87gll")]
+position = Vector2(2.15625, -5.04688)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye13" parent="abyss" instance=ExtResource("4_87gll")]
+position = Vector2(-3.32813, -4.53125)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye14" parent="abyss" instance=ExtResource("5_82yvr")]
+position = Vector2(-1.875, -4.54688)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye15" parent="abyss" instance=ExtResource("5_82yvr")]
+position = Vector2(-4, -5.73438)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye16" parent="abyss" instance=ExtResource("5_82yvr")]
+position = Vector2(0.734375, -5.5625)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye17" parent="abyss" instance=ExtResource("5_82yvr")]
+position = Vector2(0.0625, -4.64063)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye18" parent="abyss" instance=ExtResource("5_82yvr")]
+position = Vector2(1.96875, -5.9375)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye19" parent="abyss" instance=ExtResource("4_87gll")]
+position = Vector2(-2.5, -5.5)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye20" parent="abyss" instance=ExtResource("5_82yvr")]
+position = Vector2(1.3125, -4.59375)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye" parent="abyss" instance=ExtResource("4_87gll")]
+position = Vector2(-3.14063, -6.53125)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye2" parent="abyss" instance=ExtResource("4_87gll")]
+position = Vector2(-1.84375, -6.95313)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye3" parent="abyss" instance=ExtResource("4_87gll")]
+position = Vector2(1.46875, -6.90625)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye4" parent="abyss" instance=ExtResource("5_82yvr")]
+position = Vector2(-3.65625, -7.34375)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye5" parent="abyss" instance=ExtResource("5_82yvr")]
+position = Vector2(2.42188, -6.57813)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye6" parent="abyss" instance=ExtResource("5_82yvr")]
+position = Vector2(-2.32813, -7.51563)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye7" parent="abyss" instance=ExtResource("5_82yvr")]
+position = Vector2(0.234375, -7.34375)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye8" parent="abyss" instance=ExtResource("5_82yvr")]
+position = Vector2(2.10938, -7.57813)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye9" parent="abyss" instance=ExtResource("5_82yvr")]
+position = Vector2(3.07813, -7.14063)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="eye10" parent="abyss" instance=ExtResource("5_82yvr")]
+position = Vector2(0.171875, -6.29688)
+scale = Vector2(0.015625, 0.015625)
+
+[node name="hitbox" type="Area2D" parent="abyss"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="abyss/hitbox"]
+position = Vector2(0, 0.0390625)
+shape = SubResource("RectangleShape2D_82yvr")
+
+[node name="right_hand" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_gixav")
+animation = &"grab"
+autoplay = "idle"
+
+[node name="particles" type="CPUParticles2D" parent="right_hand"]
+position = Vector2(7, 3)
+emitting = false
+amount = 100
+lifetime = 0.3
+one_shot = true
+lifetime_randomness = 0.3
+emission_shape = 2
+emission_sphere_radius = 46.24
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 70.71
+initial_velocity_max = 141.41
+anim_speed_min = 1.0
+anim_speed_max = 11.0
+
+[node name="eye3" parent="right_hand" instance=ExtResource("5_82yvr")]
+position = Vector2(-7, 34)
+
+[node name="eye" parent="right_hand" instance=ExtResource("4_87gll")]
+
+[node name="eye2" parent="right_hand" instance=ExtResource("5_82yvr")]
+position = Vector2(20, 17)
+
+[node name="hitbox" type="Area2D" parent="right_hand"]
+
+[node name="hitbox" type="CollisionShape2D" parent="right_hand/hitbox"]
+position = Vector2(12, 23)
+shape = SubResource("RectangleShape2D_0d5xh")
+
+[node name="left_hand" type="AnimatedSprite2D" parent="."]
+position = Vector2(-200, -75)
+sprite_frames = SubResource("SpriteFrames_yip5d")
+animation = &"grab"
+autoplay = "idle"
+
+[node name="particles" type="CPUParticles2D" parent="left_hand"]
+position = Vector2(-5, 6)
+emitting = false
+amount = 100
+lifetime = 0.3
+one_shot = true
+lifetime_randomness = 0.3
+emission_shape = 2
+emission_sphere_radius = 46.24
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 70.71
+initial_velocity_max = 141.41
+anim_speed_min = 1.0
+anim_speed_max = 11.0
+
+[node name="eye" parent="left_hand" instance=ExtResource("4_87gll")]
+position = Vector2(-8, 2)
+
+[node name="eye2" parent="left_hand" instance=ExtResource("5_82yvr")]
+position = Vector2(5, 30)
+
+[node name="eye3" parent="left_hand" instance=ExtResource("5_82yvr")]
+position = Vector2(-26, 19)
+
+[node name="hitbox" type="Area2D" parent="left_hand"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="left_hand/hitbox"]
+position = Vector2(-12, 23)
+shape = SubResource("RectangleShape2D_gt3ev")
+
+[connection signal="body_entered" from="abyss/hitbox" to="." method="_on_hitbox_body_entered"]
+[connection signal="body_entered" from="right_hand/hitbox" to="." method="_on_hitbox_body_entered"]
+[connection signal="body_entered" from="left_hand/hitbox" to="." method="_on_hitbox_body_entered"]
