@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://cw0toec4durqg"]
+
+[ext_resource type="Texture2D" uid="uid://bgbcxd38udxkc" path="res://Sprites/Config/mobileControlsButtons/right.png" id="1_wl2bc"]
+[ext_resource type="Texture2D" uid="uid://gkvcn2wwnjr0" path="res://Sprites/Config/mobileControlsButtons/rightPressed.png" id="2_74gtw"]
+[ext_resource type="Texture2D" uid="uid://ns2lceyr5anc" path="res://Sprites/Config/mobileControlsButtons/left.png" id="3_gvenv"]
+[ext_resource type="Texture2D" uid="uid://xpmcawc05p78" path="res://Sprites/Config/mobileControlsButtons/leftPressed.png" id="4_f3dmr"]
+[ext_resource type="Texture2D" uid="uid://dwq1s7hxaga24" path="res://Sprites/Config/mobileControlsButtons/up.png" id="5_x5key"]
+[ext_resource type="Texture2D" uid="uid://3eol8plpe7qr" path="res://Sprites/Config/mobileControlsButtons/upPressed.png" id="6_x73ub"]
+[ext_resource type="Texture2D" uid="uid://2vuv0xu8vh0o" path="res://Sprites/Config/mobileControlsButtons/down.png" id="7_3co7g"]
+[ext_resource type="Texture2D" uid="uid://ghffo84dlvg3" path="res://Sprites/Config/mobileControlsButtons/downPressed.png" id="8_rmq5s"]
+[ext_resource type="Texture2D" uid="uid://c18x50pjs7lsf" path="res://Sprites/Config/mobileControlsButtons/dash.png" id="9_6fef1"]
+[ext_resource type="Texture2D" uid="uid://btvvdxelkkfl" path="res://Sprites/Config/mobileControlsButtons/dashPressed.png" id="10_rjdhn"]
+[ext_resource type="Texture2D" uid="uid://dj0djhvis4bqy" path="res://Sprites/Config/mobileControlsButtons/pause.png" id="11_gvenv"]
+[ext_resource type="Texture2D" uid="uid://dhqpxf60cqtdb" path="res://Sprites/Config/mobileControlsButtons/pausePressed.png" id="12_f3dmr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_h07r8"]
+radius = 13.0
+
+[node name="mobileControls" type="CanvasLayer" unique_id=119434746]
+
+[node name="left" type="TouchScreenButton" parent="." unique_id=424905839]
+position = Vector2(12, 404)
+scale = Vector2(3, 3)
+texture_normal = ExtResource("1_wl2bc")
+texture_pressed = ExtResource("2_74gtw")
+shape = SubResource("CircleShape2D_h07r8")
+shape_visible = false
+action = "left"
+
+[node name="right" type="TouchScreenButton" parent="." unique_id=1455439040]
+position = Vector2(108, 404)
+scale = Vector2(3, 3)
+texture_normal = ExtResource("3_gvenv")
+texture_pressed = ExtResource("4_f3dmr")
+shape = SubResource("CircleShape2D_h07r8")
+shape_visible = false
+action = "right"
+
+[node name="up" type="TouchScreenButton" parent="." unique_id=838947984]
+position = Vector2(404, 404)
+scale = Vector2(3, 3)
+texture_normal = ExtResource("5_x5key")
+texture_pressed = ExtResource("6_x73ub")
+shape = SubResource("CircleShape2D_h07r8")
+shape_visible = false
+action = "jump"
+
+[node name="down" type="TouchScreenButton" parent="." unique_id=300988927]
+position = Vector2(12, 341)
+scale = Vector2(2, 2)
+texture_normal = ExtResource("7_3co7g")
+texture_pressed = ExtResource("8_rmq5s")
+shape = SubResource("CircleShape2D_h07r8")
+shape_visible = false
+action = "down"
+
+[node name="dash" type="TouchScreenButton" parent="." unique_id=1371125162]
+position = Vector2(436, 341)
+scale = Vector2(2, 2)
+texture_normal = ExtResource("9_6fef1")
+texture_pressed = ExtResource("10_rjdhn")
+shape = SubResource("CircleShape2D_h07r8")
+shape_visible = false
+action = "dash"
+
+[node name="pause" type="TouchScreenButton" parent="." unique_id=1837859231]
+position = Vector2(12, 11)
+scale = Vector2(2, 2)
+texture_normal = ExtResource("11_gvenv")
+texture_pressed = ExtResource("12_f3dmr")
+shape = SubResource("CircleShape2D_h07r8")
+shape_visible = false
+action = "ui_cancel"

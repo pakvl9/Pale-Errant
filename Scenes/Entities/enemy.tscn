@@ -1,62 +1,126 @@
-[gd_scene load_steps=21 format=3 uid="uid://c353xtu4fqcce"]
+[gd_scene load_steps=31 format=3 uid="uid://c353xtu4fqcce"]
 
 [ext_resource type="Script" uid="uid://g72gm84nvck1" path="res://Scripts/EntitiesControls/enemyController.gd" id="1_o6kgl"]
-[ext_resource type="Texture2D" uid="uid://y4h670xg02ek" path="res://Sprites/mainSprites.png" id="2_ge2ll"]
+[ext_resource type="Texture2D" uid="uid://b57xniq1u61xy" path="res://Sprites/EntitiesSprites/enemyDashInto.png" id="2_o6kgl"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_o6kgl"]
+load_path = "res://.godot/imported/enemyDashInto.png-c88b332c5d4f2218722ddbd066ae8bf2.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hroqg"]
+atlas = SubResource("CompressedTexture2D_o6kgl")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ny53q"]
+atlas = SubResource("CompressedTexture2D_o6kgl")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iaxvc"]
+atlas = SubResource("CompressedTexture2D_o6kgl")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cbtin"]
+atlas = ExtResource("2_o6kgl")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k0ta7"]
+atlas = SubResource("CompressedTexture2D_o6kgl")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_a1rq5"]
+load_path = "res://.godot/imported/mainSprites.png-91336a2c766ee5c7eac947c038f94f99.ctex"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1f0kj"]
-atlas = ExtResource("2_ge2ll")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(128, 80, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_afpow"]
-atlas = ExtResource("2_ge2ll")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(176, 112, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_287tu"]
-atlas = ExtResource("2_ge2ll")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(144, 16, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0830c"]
-atlas = ExtResource("2_ge2ll")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(160, 16, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ghaa6"]
-atlas = ExtResource("2_ge2ll")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(176, 16, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1dp5w"]
-atlas = ExtResource("2_ge2ll")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(144, 32, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_auwsv"]
-atlas = ExtResource("2_ge2ll")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(160, 32, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8uf12"]
-atlas = ExtResource("2_ge2ll")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(176, 32, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_o6kgl"]
-atlas = ExtResource("2_ge2ll")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(128, 48, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ge2ll"]
-atlas = ExtResource("2_ge2ll")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(144, 48, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ygq1y"]
-atlas = ExtResource("2_ge2ll")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(160, 48, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_tx8ge"]
-atlas = ExtResource("2_ge2ll")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(176, 48, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_4ar56"]
-atlas = ExtResource("2_ge2ll")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(128, 64, 16, 16)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ne65n"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hroqg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ny53q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iaxvc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cbtin")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k0ta7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cbtin")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k0ta7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cbtin")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k0ta7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cbtin")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k0ta7")
+}],
+"loop": false,
+"name": &"dashInto",
+"speed": 15.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_1f0kj")
@@ -127,13 +191,22 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ne65n"]
 size = Vector2(10, 2.5)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ygq1y"]
+size = Vector2(14, 3)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_afpow"]
-size = Vector2(12, 11)
+size = Vector2(12, 12.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o6kgl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tx8ge"]
+size = Vector2(18, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ge2ll"]
+size = Vector2(12, 12)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1f0kj"]
 size = Vector2(8, 15)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_o6kgl"]
 
 [node name="enemy" type="CharacterBody2D" groups=["enemy"]]
 z_index = 9
@@ -141,40 +214,76 @@ z_as_relative = false
 script = ExtResource("1_o6kgl")
 
 [node name="sprite" type="AnimatedSprite2D" parent="."]
+z_index = 1
 sprite_frames = SubResource("SpriteFrames_ne65n")
-animation = &"jump"
+animation = &"idle"
 autoplay = "idle"
-frame = 4
-frame_progress = 1.0
 
-[node name="ray_wall" type="RayCast2D" parent="sprite"]
+[node name="rayCasts" type="Node2D" parent="sprite"]
+z_index = -1
+
+[node name="ray_wall" type="RayCast2D" parent="sprite/rayCasts"]
 target_position = Vector2(5, 0)
 
-[node name="ray_floor" type="RayCast2D" parent="sprite"]
+[node name="ray_floor" type="RayCast2D" parent="sprite/rayCasts"]
 target_position = Vector2(6, 9)
 
 [node name="hurtbox" type="Area2D" parent="."]
 
-[node name="hurtbox_col" type="CollisionShape2D" parent="hurtbox"]
+[node name="hurtbox_standart_collision" type="CollisionShape2D" parent="hurtbox"]
 position = Vector2(0, -7)
 shape = SubResource("RectangleShape2D_ne65n")
+
+[node name="hurtbox_dashInto_collision" type="CollisionShape2D" parent="hurtbox"]
+position = Vector2(0, -5.5)
+shape = SubResource("RectangleShape2D_ygq1y")
+disabled = true
 
 [node name="hitbox" type="Area2D" parent="."]
 position = Vector2(12, -3)
 
 [node name="hitbox_col" type="CollisionShape2D" parent="hitbox"]
-position = Vector2(-12, 5)
+position = Vector2(-12, 4.25)
 shape = SubResource("RectangleShape2D_afpow")
-
-[node name="Collision" type="CollisionShape2D" parent="."]
-position = Vector2(0, 0.5)
-shape = SubResource("RectangleShape2D_1f0kj")
 
 [node name="tilemap_detector" type="Area2D" parent="."]
 
 [node name="detector" type="CollisionShape2D" parent="tilemap_detector"]
 shape = SubResource("RectangleShape2D_o6kgl")
 
-[connection signal="body_entered" from="hurtbox" to="." method="_on_hurtbox_body_entered"]
+[node name="dashInto_detector" type="Area2D" parent="."]
+
+[node name="detector" type="CollisionShape2D" parent="dashInto_detector"]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_tx8ge")
+
+[node name="blocked" type="CollisionShape2D" parent="."]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_ge2ll")
+disabled = true
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_1f0kj")
+
+[node name="particles" type="Node2D" parent="."]
+
+[node name="dashInto" type="CPUParticles2D" parent="particles"]
+position = Vector2(1, 7)
+emitting = false
+amount = 4
+lifetime = 0.3
+one_shot = true
+emission_shape = 4
+emission_points = PackedVector2Array(0.5, 0.5, -0.5, 0.5, -1.5, 0.5)
+emission_colors = PackedColorArray()
+direction = Vector2(1, -0.5)
+spread = 15.0
+gravity = Vector2(0, 300)
+initial_velocity_min = 60.0
+initial_velocity_max = 100.0
+
+[connection signal="area_entered" from="hurtbox" to="." method="_on_hurtbox_area_entered"]
 [connection signal="body_entered" from="hitbox" to="." method="_on_hitbox_body_entered"]
 [connection signal="body_entered" from="tilemap_detector" to="." method="_on_tilemap_detector_body_entered"]
+[connection signal="body_entered" from="dashInto_detector" to="." method="_on_dash_into_detector_body_entered"]

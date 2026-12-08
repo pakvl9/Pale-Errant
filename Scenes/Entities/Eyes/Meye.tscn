@@ -1,6 +1,6 @@
 [gd_scene load_steps=19 format=3 uid="uid://do155u03lmyhk"]
 
-[ext_resource type="Texture2D" uid="uid://c8i4jhhr7vig6" path="res://Sprites/eye.png" id="1_kx188"]
+[ext_resource type="Texture2D" uid="uid://c8i4jhhr7vig6" path="res://Sprites/EntitiesSprites/eye.png" id="1_kx188"]
 [ext_resource type="Script" uid="uid://oeccm7ccphcu" path="res://Scripts/EntitiesControls/eyeSpriteSwitcher.gd" id="2_ndne1"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_le614"]
@@ -43,7 +43,7 @@ region = Rect2(96, 32, 32, 32)
 atlas = ExtResource("1_kx188")
 region = Rect2(0, 32, 32, 32)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_xceyy"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_1jik3"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -134,7 +134,7 @@ region = Rect2(96, 128, 32, 32)
 atlas = ExtResource("1_kx188")
 region = Rect2(0, 128, 32, 32)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_tyi42"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_tk2kp"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -171,10 +171,10 @@ animations = [{
 
 [node name="eye" type="AnimatedSprite2D"]
 position = Vector2(0, 1)
-sprite_frames = SubResource("SpriteFrames_xceyy")
+sprite_frames = SubResource("SpriteFrames_1jik3")
 animation = &"happy"
 script = ExtResource("2_ndne1")
 
 [node name="iris" type="AnimatedSprite2D" parent="."]
-sprite_frames = SubResource("SpriteFrames_tyi42")
+sprite_frames = SubResource("SpriteFrames_tk2kp")
 animation = &"normal"

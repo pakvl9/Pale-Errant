@@ -1,14 +1,16 @@
 [gd_scene load_steps=24 format=3 uid="uid://dxms0k1geu310"]
 
 [ext_resource type="Script" uid="uid://b3lhqxbxtdqb7" path="res://Scripts/EntitiesControls/monsterController.gd" id="1_hyvb2"]
-[ext_resource type="Texture2D" uid="uid://bwwqnbmidff3l" path="res://Sprites/handsSprites.png" id="1_xhoai"]
-[ext_resource type="Texture2D" uid="uid://y4h670xg02ek" path="res://Sprites/mainSprites.png" id="2_i44lo"]
-[ext_resource type="Texture2D" uid="uid://b2q68u0agiyg3" path="res://Sprites/bodyMonsterSprite.png" id="3_gixav"]
+[ext_resource type="Texture2D" uid="uid://bwwqnbmidff3l" path="res://Sprites/EntitiesSprites/handsSprites.png" id="1_xhoai"]
+[ext_resource type="Texture2D" uid="uid://b2q68u0agiyg3" path="res://Sprites/EntitiesSprites/bodyMonsterSprite.png" id="3_gixav"]
 [ext_resource type="PackedScene" uid="uid://ctpmdtuaj0pq" path="res://Scenes/Entities/Eyes/Beye.tscn" id="4_87gll"]
 [ext_resource type="PackedScene" uid="uid://do155u03lmyhk" path="res://Scenes/Entities/Eyes/Meye.tscn" id="5_82yvr"]
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_a1rq5"]
+load_path = "res://.godot/imported/mainSprites.png-91336a2c766ee5c7eac947c038f94f99.ctex"
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_cyu0s"]
-atlas = ExtResource("2_i44lo")
+atlas = SubResource("CompressedTexture2D_a1rq5")
 region = Rect2(16, 128, 16, 16)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_87gll"]
@@ -128,7 +130,7 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gt3ev"]
 size = Vector2(50, 74)
 
-[node name="monster" type="Node2D"]
+[node name="monster" type="Node2D" groups=["monster"]]
 z_index = 11
 script = ExtResource("1_hyvb2")
 
@@ -257,10 +259,10 @@ autoplay = "idle"
 [node name="particles" type="CPUParticles2D" parent="right_hand"]
 position = Vector2(7, 3)
 emitting = false
-amount = 100
-lifetime = 0.3
+amount = 50
+lifetime = 0.2
 one_shot = true
-lifetime_randomness = 0.3
+lifetime_randomness = 0.1
 emission_shape = 2
 emission_sphere_radius = 46.24
 spread = 180.0
@@ -287,16 +289,16 @@ shape = SubResource("RectangleShape2D_0d5xh")
 [node name="left_hand" type="AnimatedSprite2D" parent="."]
 position = Vector2(-200, -75)
 sprite_frames = SubResource("SpriteFrames_yip5d")
-animation = &"grab"
+animation = &"idle"
 autoplay = "idle"
 
 [node name="particles" type="CPUParticles2D" parent="left_hand"]
 position = Vector2(-5, 6)
 emitting = false
-amount = 100
-lifetime = 0.3
+amount = 50
+lifetime = 0.2
 one_shot = true
-lifetime_randomness = 0.3
+lifetime_randomness = 0.1
 emission_shape = 2
 emission_sphere_radius = 46.24
 spread = 180.0
