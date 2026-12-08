@@ -22,7 +22,7 @@ The world exists in stark monochrome. There is no salvation. There is only the c
 * **Art & Pixel Graphics / Music & SFX:** Created by [Pakvl](https://ifyf.itch.io/pale-errant)
 
 ## How to Run Locally
-1. Clone this repository: `git clone <your-repo-url>`
+1. Clone this repository: `git clone "https://github.com/pakvl9/Pale-Errant"`
 2. Open **Godot Engine** and click **Import**.
 3. Select the `project.godot` file and press `F5` to run.
 
