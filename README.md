@@ -1,8 +1,8 @@
-## Pale Errant
+# Pale Errant
 
 A minimalist monochrome 2D roguelite platformer made with **Godot Engine**. 
 
-##Status: Discontinued Prototype. 
+## Status: Discontinued Prototype. 
 This repository contains the source code, custom pixel art sprites, and original soundtracks from an early development build. Shared for educational and portfolio purposes.
 
 **[Play or download on itch.io](https://ifyf.itch.io/pale-errant)**
